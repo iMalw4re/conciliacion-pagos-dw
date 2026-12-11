@@ -1,0 +1,12 @@
+# Secretos y entorno virtual
+.env
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos pesados o generados localmente
+data/raw/*.csv
+data/quarantine/*.csv
