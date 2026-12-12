@@ -1,7 +1,19 @@
-# Secretos y entorno virtual
+
+# Variables de entorno y credenciales
 .env
-.venv/
-venv/
+.env.*
+!.env.example
+
+# Archivos de configuracion local
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
 # Archivos temporales de Python
 __pycache__/
